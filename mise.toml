@@ -1,0 +1,6 @@
+[env]
+_.file = ".env"
+
+[tasks.aoc]
+description = "Initialize an Advent of Code puzzle"
+run = "roc aoc.roc"
